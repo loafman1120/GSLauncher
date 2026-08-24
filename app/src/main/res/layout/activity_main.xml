@@ -8,14 +8,10 @@
         android:id="@+id/homeArtwork"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_marginStart="4dp"
-        android:layout_marginTop="3dp"
-        android:layout_marginEnd="4dp"
-        android:layout_marginBottom="58dp"
         android:clickable="true"
         android:contentDescription="@null"
         android:focusable="true"
         android:scaleType="centerCrop"
-        android:src="@drawable/home_background_landscape_cropped_v2" />
+        android:src="@drawable/home_screen_artwork" />
 
 </FrameLayout>

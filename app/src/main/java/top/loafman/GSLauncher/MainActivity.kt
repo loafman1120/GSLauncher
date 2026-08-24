@@ -29,9 +29,9 @@ class MainActivity : AppCompatActivity() {
     private lateinit var artwork: ImageView
 
     // 点击区域使用原图坐标，ImageView 缩放后仍能精确对应画面。
-    private val learningRegion = RectF(130f, 390f, 2_100f, 1_240f)
-    private val settingsRegion = RectF(1_730f, 0f, 2_290f, 282f)
-    private val hiddenAdminRegion = RectF(150f, 70f, 1_100f, 360f)
+    private val learningRegion = RectF(121f, 363f, 1_955f, 1_155f)
+    private val settingsRegion = RectF(1_611f, 0f, 2_132f, 263f)
+    private val hiddenAdminRegion = RectF(140f, 65f, 1_024f, 335f)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -63,7 +63,7 @@ class MainActivity : AppCompatActivity() {
                 val point = imagePoint(e.x, e.y) ?: return true
                 when {
                     learningRegion.contains(point.x, point.y) -> launchLearningApp()
-                    settingsRegion.contains(point.x, point.y) -> openSystemSettings()
+                    settingsRegion.contains(point.x, point.y) -> openWifiSettings()
                 }
                 return true
             }
@@ -120,10 +120,10 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun openSystemSettings() {
+    private fun openWifiSettings() {
         Prefs.setLastLaunched(this, "com.android.settings")
         try {
-            startActivity(Intent(Settings.ACTION_SETTINGS))
+            startActivity(Intent(Settings.ACTION_WIFI_SETTINGS))
         } catch (_: Exception) {
             Toast.makeText(this, "无法打开", Toast.LENGTH_SHORT).show()
         }
@@ -133,6 +133,7 @@ class MainActivity : AppCompatActivity() {
         WindowCompat.setDecorFitsSystemWindows(window, false)
         WindowInsetsControllerCompat(window, window.decorView).apply {
             systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+            hide(WindowInsetsCompat.Type.statusBars())
             show(WindowInsetsCompat.Type.navigationBars())
         }
     }
