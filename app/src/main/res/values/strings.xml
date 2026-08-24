@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智牛</string>
+    <string name="app_not_found">无法启动该应用</string>
+    <string name="admin_title">管理员通道</string>
+    <string name="pin_hint">管理员 PIN</string>
+    <string name="pin_wrong">PIN 错误</string>
+    <string name="pin_new_hint">新 PIN（至少 4 位）</string>
+    <string name="pin_confirm_hint">确认新 PIN</string>
+    <string name="pin_too_short">PIN 至少 4 位</string>
+    <string name="pin_mismatch">两次输入不一致</string>
+    <string name="pin_updated">PIN 已更新</string>
+    <string name="change_pin_title">修改管理员 PIN</string>
+    <string name="btn_release">解除固定并停止守护</string>
+    <string name="btn_resume">恢复锁定守护</string>
+    <string name="btn_settings">打开系统设置</string>
+    <string name="btn_home_settings">更换默认桌面</string>
+    <string name="btn_change_pin">修改 PIN</string>
+    <string name="btn_close">关闭</string>
+    <string name="btn_all_apps">全部应用</string>
+    <string name="admin_apps_title">全部应用</string>
+    <string name="btn_back_to_admin">返回管理</string>
+    <string name="accessibility_desc">智牛桌面守护：拦截非授权应用抢占前台、自动收起通知栏，维持设备锁定模式。仅监听窗口切换事件，不读取屏幕内容。</string>
+    <string name="activation_title">桌面尚未完全激活</string>
+    <string name="btn_set_home">① 设为默认桌面</string>
+    <string name="btn_open_a11y">② 开启无障碍守护</string>
+    <string name="btn_pin_screen">③ 进入锁定</string>
+    <string name="a11y_open_hint">在列表中找到「智牛桌面」并开启</string>
+    <string name="pin_started">已进入屏幕固定（长按返回+最近任务可临时退出）</string>
+    <string name="pin_failed">无法进入屏幕固定</string>
+    <string name="a11y_via_dhizuku_start">正在通过 Dhizuku 开启无障碍…</string>
+    <string name="a11y_via_dhizuku_ok">已通过 Dhizuku 开启无障碍守护</string>
+    <string name="a11y_via_dhizuku_fail">Dhizuku 授权或服务不可用，已转跳系统设置，请手动开启</string>
+</resources>
